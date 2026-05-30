@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+requests
+ta-lib
+langchain
+langchain-openai
+python-dotenv
+matplotlib

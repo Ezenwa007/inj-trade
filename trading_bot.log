@@ -1,0 +1,33 @@
+2026-05-28 13:40:27,115 | INFO | 🚀 Starting Trading Bot Loop
+2026-05-28 13:40:27,133 | INFO | Interval: 600 seconds | Log file: trading_bot.log
+2026-05-28 13:40:27,134 | INFO | Press Ctrl+C to stop.
+
+2026-05-28 13:40:27,135 | INFO | 🔄 Running decision cycle...
+2026-05-28 13:40:31,118 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 13:40:37,507 | INFO | ACTION: SELL | Confidence: 60% | Size: 0.5 | Reason: Price below EMA20 and MACD negative indicate a short-term bearish bias
+2026-05-28 13:41:24,139 | INFO | ⛔ Trading bot stopped by user.
+2026-05-28 14:52:46,903 | INFO | 🚀 Starting Full Trading Bot with Executor
+2026-05-28 14:52:46,911 | INFO | DRY_RUN = True | Interval = 600s
+2026-05-28 14:52:46,911 | INFO | Press Ctrl+C to stop
+
+2026-05-28 14:52:46,911 | INFO | [2026-05-28 14:52:46] 🔄 Running decision cycle...
+2026-05-28 14:52:49,959 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 14:52:51,810 | INFO | 🎯 ACTION: HOLD | Confidence: 40% | Reason: Parse error
+2026-05-28 14:52:51,813 | INFO | ✅ No trade needed (hold or zero size)
+2026-05-28 14:58:17,776 | INFO | ⛔ Bot stopped by user.
+2026-05-28 14:58:47,141 | INFO | 🚀 Starting Full Trading Bot with Executor
+2026-05-28 14:58:47,145 | INFO | DRY_RUN = True | Interval = 600s
+2026-05-28 14:58:47,145 | INFO | Press Ctrl+C to stop
+
+2026-05-28 14:58:47,147 | INFO | [2026-05-28 14:58:47] 🔄 Running decision cycle...
+2026-05-28 14:58:48,225 | ERROR | ❌ Error: 'ema20'
+2026-05-28 15:05:58,303 | INFO | 🚀 Starting Full Trading Bot with Executor
+2026-05-28 15:05:58,306 | INFO | DRY_RUN = True | Interval = 600s
+2026-05-28 15:05:58,306 | INFO | Press Ctrl+C to stop
+
+2026-05-28 15:05:58,306 | INFO | [2026-05-28 15:05:58] 🔄 Running decision cycle...
+2026-05-28 15:06:10,196 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-28 15:06:25,409 | INFO | 🎯 ACTION: BUY | Confidence: 65% | Reason: MACD bullish crossover with price above EMA20 signals upward momentum
+2026-05-28 15:06:25,411 | INFO | 🧪 DRY-RUN EXECUTING: BUY | Size: 0.55
+2026-05-28 15:06:25,411 | INFO |    → DRY RUN MODE: Order NOT sent to blockchain
+2026-05-28 15:07:32,690 | INFO | ⛔ Bot stopped by user.
