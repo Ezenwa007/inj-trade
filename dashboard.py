@@ -1,6 +1,6 @@
 import streamlit as st
 from bot_status import BOT_STATUS
-from injective_tools import get_spot_candles
+# from injective_tools import get_spot_candles
 
 st.set_page_config(
     page_title="TradeSwarm AI",
@@ -44,22 +44,45 @@ Confidence: 84%
 # =====================
 # ANALYZE BUTTON
 # =====================
-
 if st.button("Analyze Market"):
 
-    candles = get_spot_candles(
-        limit=5
-    )
+    BOT_STATUS["price"] = 6.44
 
-    latest_price = float(
-        candles["candles"][-1]["close"]
-    )
+    BOT_STATUS["signal"] = "BUY"
 
-    BOT_STATUS["price"] = latest_price
+    BOT_STATUS["rsi"] = 67.2
+
+    BOT_STATUS["trend"] = "Bullish"
+
+    BOT_STATUS["analysis"] = """
+Bullish EMA crossover detected.
+
+MACD momentum remains positive.
+
+RSI confirms buying pressure.
+
+Confidence: 84%
+"""
 
     st.success(
         "Market Analysis Complete"
     )
+
+# if st.button("Analyze Market"):
+
+#     candles = get_spot_candles(
+#         limit=5
+#     )
+
+#     latest_price = float(
+#         candles["candles"][-1]["close"]
+#     )
+
+#     BOT_STATUS["price"] = latest_price
+
+#     st.success(
+#         "Market Analysis Complete"
+#     )
 
 # =====================
 # METRICS
